@@ -135,7 +135,7 @@ if(isset($_SESSION['currentExercise'])) {
             <div class="offset-by-one animated bounceIn" id="bubble">
                 <div class="text-box clearfix" style="width:250px">
                     <!--<h2>Wow!</h2>-->
-                    <h3 id="exercise_text"><?php if($game->getExercise() != null && $_SESSION['sandbox'] !== true) { $game->setPlayerName($db->getPlayerName()); echo $game->getExercise()->getDescription(); } ?></h3>
+                    <h3 id="exercise_text"><?php if($game->getExercise() != null && @$_SESSION['sandbox'] !== true) { $game->setPlayerName($db->getPlayerName()); echo $game->getExercise()->getDescription(); } ?></h3>
                     <!--<p>Zeige mir die Liste der Bewohner.</p>-->
 		    <a id="continue_button" class="large red button radius right"><?=Lang::txt('Weiter');?></a>
 		    <a id="certificate_button" class="large green button radius right" style="display:none" href="cert.php" target=_blank"><?=Lang::txt('Zertifikat');?></a>
@@ -322,7 +322,7 @@ if(isset($_SESSION['currentExercise'])) {
 		}});
 
 <?php
-if($_SESSION['sandbox'] !== true) {
+if(@$_SESSION['sandbox'] !== true) {
 echo <<<JS
 			jQuery(document).ready(function ($) { setTimeout(function() {
 				$(document).foundation('joyride', 'start'); }, 500);
