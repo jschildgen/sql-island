@@ -102,7 +102,7 @@ if(isset($_SESSION['currentExercise'])) {
         <a href="" class="menu-button red button" id="menu-button"></a>
         <div class="title"><h1>SQL Island</h1></div>
         <div class="right">&nbsp;</div>
-        <div class="logo"><img src="./images/wf/logo.png" width="179" height="94" alt="SQL Island" ></div>
+        <div class="logo"><a href="https://www.rptu.de" target="_blank"><img src="./images/wf/logo.png" width="179" height="94" alt="SQL Island" ></a></div>
     </div>
 
     <div class="row show-on-phones">
