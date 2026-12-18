@@ -216,12 +216,13 @@ if(isset($_SESSION['currentExercise'])) {
   <h2 id="modalTitle"><?=Lang::txt('Sprache wechseln');?></h2>
   <p class="lead"><?=Lang::txt('Bitte wähle eine Sprache.');?></p>
   <p><?=Lang::txt('Danach wird das Spiel neu gestartet');?></p>
-  <p><a href="./?lang=de" class="button">Deutsch</a>
-     <a href="./?lang=en" class="button">English</a>
-     <a href="./?lang=es" class="button">Español</a>
-     <a href="./?lang=pt" class="button">Português</a>
-     <a href="./?lang=fr" class="button">Français</a>
-     <a href="./?lang=hu" class="button">Magyar / Hungarian</a>
+  <p> <a href="./?lang=de" class="button">🇩🇪 Deutsch</a>
+      <a href="./?lang=en" class="button">🇬🇧 English</a>
+      <a href="./?lang=es" class="button">🇪🇸 Español</a>
+      <a href="./?lang=pt" class="button">🇵🇹 Português</a>
+      <a href="./?lang=fr" class="button">🇫🇷 Français</a>
+      <a href="./?lang=hu" class="button">🇭🇺 Magyar / Hungarian</a>
+      <a href="./?lang=nl" class="button">🇳🇱 Nederlands</a>
   <a class="close-reveal-modal" aria-label="Close">&#215;</a>
 </div>
 
@@ -235,7 +236,7 @@ if(isset($_SESSION['currentExercise'])) {
 <div id="info-modal" class="reveal-modal tiny" data-reveal aria-labelledby="modalTitle" aria-hidden="true" role="dialog">
   <h2 id="modalTitle">http://www.sql-island.de - SQL Island</h2>
   <p class="lead"><?=Lang::txt('Ein Text-Adventure-Lernspiel für die Datenbanksprache SQL');?></p>
-  <p><?=Lang::txt('Das Spiel wurde an der RPTU in Kaiserslautern in der AG Heterogene Informationssysteme / Lehrgebiet Informationssysteme von Johannes Schildgen entwickelt. Ein großer Dank geht an Isabell Ruth, die die Grafiken erstellt hat, sowie an Marlene van den Ecker für die Übersetzung ins Englische, Adilson Vahldick für die portugiesische Übersetzung, Ramón Vicente Picazo Cayuela für die spanische Übersetzung, Hervé L\'helguen für die Übersetzung ins Französische und Péter Perger für die ungarische Übersetzung.');?></p>
+  <p><?=Lang::txt('Das Spiel wurde an der RPTU in Kaiserslautern in der AG Heterogene Informationssysteme / Lehrgebiet Informationssysteme von Johannes Schildgen entwickelt. Ein großer Dank geht an Isabell Ruth, die die Grafiken erstellt hat, sowie an Marlene van den Ecker für die Übersetzung ins Englische, Adilson Vahldick für die portugiesische Übersetzung, Ramón Vicente Picazo Cayuela für die spanische Übersetzung, Hervé L\'helguen für die Übersetzung ins Französische, Péter Perger für die ungarische Übersetzung und Gerrit Jan Hoogeland für die Übersetzung ins Niederländische.');?></p>
 	<p><a href="https://www.johannesschildgen.de" class="button" target="_blank"><?=Lang::txt('Weitere Infos, Impressum, Kontakt und Publikationen'); ?></a></p>
   <a class="close-reveal-modal" aria-label="Close">&#215;</a>
 </div>

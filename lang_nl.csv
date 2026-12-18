@@ -16,13 +16,13 @@ m|m
 Baecker|bakker
 friedlich|vriendelijk
 Ernst Peng|Ernst Dreun
-Waffenschmied|wapensmit
+Waffenschmied|wapensmid
 Rita Ochse|Rita Os
 w|v
 Carl Ochse|Karel Os
 Kaufmann|koopman
 Dirty Dieter|Dirty Dieter
-Schmied|smit
+Schmied|smid
 boese|slecht
 Gerd Schlachter|Gerd Slachter
 Metzger|slager
@@ -60,13 +60,13 @@ Spielanleitung|Spel instructie
 Spiel neustarten|Herstart spel
 Game-Trailer Video anschauen|Bekijk de gametrailer
 Hui, was ist passiert? Es scheint, als habe ich als einziger den Flugzeugabsturz überlebt. Gut, dass ich auf dieser Insel gelandet bin. Hier gibt es ja sogar ein paar Dörfer.|Tjonge, wat is er gebeurd? Het lijkt erop dat ik de enige ben die de vliegtuigcrash heeft overleefd. Gelukkig ben ik op dit eiland terechtgekomen. Er zijn hier zelfs een paar dorpen.
-Und jede Menge Bewohner gibt es hier auch. Zeige mir die Liste der Bewohner.|En er wonen hier ook heel veel mensen. Laat me de lijst met bewoners zien.
+Und jede Menge Bewohner gibt es hier auch. Zeige mir die Liste der Bewohner.|En er wonen hier ook heel veel mensen. Laat me de lijst met inwoners zien.
 Wow, hier ist einiges los!|Wauw, wat is het hier druk!
 Mensch, was bin ich hungrig. Ich suche mir erst einmal einen Metzger, bei dem ich eine Scheibe Wurst schnorren kann.|Man, wat heb ik honger. Ik ga eerst op zoek naar een slager waar ik een plakje worst kan bedelen.
 Hier, lass es dir schmecken! Und pass bei deiner Reise gut auf, dass du dich von bösen Bewohnern fern hälst, solange du unbewaffnet bist. Denn nicht jeder hier ist friedlich!|Hier, eet smakelijk! En let er tijdens je reis goed op dat je uit de buurt blijft van kwaadaardige bewoners, zolang je ongewapend bent. Want niet iedereen hier is vriendelijk!
-Danke Erich! Nagut, dann muss ich mal schauen, welche Bewohner friedlich sind.|Bedankt, Eduard! Oké, dan ga ik eens kijken welke bewoners vreedzaam zijn.
+Danke Erich! Nagut, dann muss ich mal schauen, welche Bewohner friedlich sind.|Bedankt, Eduard! Oké, dan ga ik eens kijken welke bewoners vriendelijk zijn.
 Früher oder später brauche ich aber ein Schwert. Lasst uns einen friedlichen Waffenschmied suchen, der mir ein Schwert schmieden kann. (Hinweis: Bedingungen im WHERE-Teil kannst du mit AND verknüpfen)|Maar vroeg of laat heb ik toch een zwaard nodig. Laten we een vriendelijke wapensmid zoeken die een zwaard voor me kan smeden. (Tip: je kunt voorwaarden in het WHERE-gedeelte met AND combineren)
-Hm, das sind sehr wenige. Vielleicht gibt es noch andere friedliche Schmiede, z.B. Hufschmied, Schmied, Waffenschmied, etc. Probiere beruf LIKE '%schmied', um alle Bewohner zu finden, deren Beruf mit 'schmied' endet (% ist ein Platzhalter für beliebig viele Zeichen).|Hm, dat zijn er maar heel weinig. Misschien zijn er nog andere vriendelijke smeden, zoals hoefsmid, smid, wapensmid, enz. Probeer het commando ‘beroep LIKE ‘%smid’’ om alle inwoners te vinden van wie het beroep eindigt op ‘smid’ (% is een plaatshouder voor een willekeurig aantal tekens).
+Hm, das sind sehr wenige. Vielleicht gibt es noch andere friedliche Schmiede, z.B. Hufschmied, Schmied, Waffenschmied, etc. Probiere beruf LIKE '%schmied', um alle Bewohner zu finden, deren Beruf mit 'schmied' endet (% ist ein Platzhalter für beliebig viele Zeichen).|Hm, dat zijn er maar heel weinig. Misschien zijn er nog andere vriendelijke smeden, zoals hoefsmid, smid, wapensmid, enz. Probeer het commando ‘baan LIKE ‘%smid’’ om alle inwoners te vinden van wie de baan eindigt op ‘smid’ (% is een plaatshouder voor een willekeurig aantal tekens).
 schmied|smid
 Das sieht schon besser aus! Diese Schmiede kommen alle in Frage. Ich gehe sie dann mal nacheinander besuchen.|Dat ziet er al een stuk beter uit! Deze smederijen komen allemaal in aanmerking. Ik ga ze dan een voor een bezoeken.
 Hallo Fremder, wohin des Wegs? Ich bin Paul, der Bürgermeister von Affenstadt. Ich trage dich gerne als Bewohner meines Dorfes ein.|Hallo vreemdeling, waar ga je heen? Ik ben Paul, de burgemeester van Apenstad. Ik schrijf je graag in als inwoner van mijn dorp.
@@ -132,7 +132,7 @@ Los geht's!|Daar gaan we!
 Schreibe deine SQL-Anfrage hier hinein|Typ hier je SQL-query in
 Yeah|Yeah
 Fehler|Fout
-Es kommen zu viele Zeilen raus.|Er komen te veel regels uit.
+Es kommen zu viele Zeilen raus.|Er zijn te veel regels.
 Hinweis: Achte bei Werten, die in Anführungszeichen stehen, auf Groß-/Kleinschreibung.|Opmerking: let bij waarden die tussen aanhalingstekens staan op hoofdletters en kleine letters.
 Da fehlen noch ein Paar Zeilen.|Er ontbreken nog een paar regels.
 Das Spiel ist zu Ende.|Het spel is afgelopen.
@@ -164,4 +164,4 @@ Sandbox-Modus|Sandbox-modus
 Strg+Enter|Ctrl+Enter
 Wenn du den Sandbox-Modus startest, wird das Spiel beendet und du kannst frei auf der Datenbank arbeiten.|Als je de sandbox-modus start, wordt het spel afgesloten en kun je vrij in de database werken. 
 Ja!|Ja!
-Das Spiel wurde an der RPTU in Kaiserslautern in der AG Heterogene Informationssysteme / Lehrgebiet Informationssysteme von Johannes Schildgen entwickelt. Ein großer Dank geht an Isabell Ruth, die die Grafiken erstellt hat, sowie an Marlene van den Ecker für die Übersetzung ins Englische, Adilson Vahldick für die portugiesische Übersetzung, Ramón Vicente Picazo Cayuela für die spanische Übersetzung, Hervé L'helguen für die Übersetzung ins Französische und Péter Perger für die ungarische Übersetzung.|Het spel is ontwikkeld aan de RPTU in Kaiserslautern in de werkgroep Heterogene Informatiesystemen / vakgebied Informatiesystemen door Johannes Schildgen. Onze hartelijke dank gaat uit naar Isabell Ruth, die de afbeeldingen heeft gemaakt, evenals naar Marlene van den Ecker voor de vertaling naar het Engels, Adilson Vahldick voor de Portugese vertaling, Ramón Vicente Picazo Cayuela voor de Spaanse vertaling, Hervé L'helguen voor de vertaling naar het Frans, Péter Perger voor de Hongaarse vertaling en Gerrit Jan Hoogeland voor de Nederlandse vertaling.
+Das Spiel wurde an der RPTU in Kaiserslautern in der AG Heterogene Informationssysteme / Lehrgebiet Informationssysteme von Johannes Schildgen entwickelt. Ein großer Dank geht an Isabell Ruth, die die Grafiken erstellt hat, sowie an Marlene van den Ecker für die Übersetzung ins Englische, Adilson Vahldick für die portugiesische Übersetzung, Ramón Vicente Picazo Cayuela für die spanische Übersetzung, Hervé L'helguen für die Übersetzung ins Französische, Péter Perger für die ungarische Übersetzung und Gerrit Jan Hoogeland für die Übersetzung ins Niederländische.|Het spel is ontwikkeld aan de RPTU in Kaiserslautern in de werkgroep Heterogene Informatiesystemen / vakgebied Informatiesystemen door Johannes Schildgen. Onze hartelijke dank gaat uit naar Isabell Ruth, die de afbeeldingen heeft gemaakt, evenals naar Marlene van den Ecker voor de vertaling naar het Engels, Adilson Vahldick voor de Portugese vertaling, Ramón Vicente Picazo Cayuela voor de Spaanse vertaling, Hervé L'helguen voor de vertaling naar het Frans, Péter Perger voor de Hongaarse vertaling en Gerrit Jan Hoogeland voor de Nederlandse vertaling.
